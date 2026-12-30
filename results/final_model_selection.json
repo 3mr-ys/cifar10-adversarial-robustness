@@ -1,0 +1,21 @@
+{
+    "selected_model": "H5 \u2014 Hybrid Improved CNN",
+    "checkpoint": "improved_cnn_h5_best.pth",
+    "checkpoint_sha256": "677b10bc5ed6e8457214520392788ab503dca1ff91cd500fd88a1d5d48d5353d",
+    "loss_weights": {
+        "clean": 0.25,
+        "augmented": 0.25,
+        "fgsm": 0.25,
+        "pgd": 0.25
+    },
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "selected_epoch": 17,
+    "validation_score": 52.9,
+    "selection_rule": "0.5 * Clean + 0.5 * PGD-40",
+    "epsilon": 0.03137254901960784,
+    "alpha": 0.00784313725490196,
+    "pgd_steps": 40,
+    "pgd_restarts": 3
+}

@@ -1,0 +1,2 @@
+Model,Samples,Clean Accuracy (%),FGSM Robust Accuracy (%),PGD Robust Accuracy (%),FGSM ASR (%),PGD ASR (%),Runtime (s)
+H5 — Final Test,10000,74.92,40.93,29.68,45.36839295248265,60.3844100373732,76.31159141589887

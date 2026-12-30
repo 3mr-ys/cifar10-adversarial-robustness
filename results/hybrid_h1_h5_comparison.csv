@@ -1,0 +1,6 @@
+Model,Clean Accuracy (%),FGSM Accuracy (%),PGD-40 Accuracy (%),Combined Score
+Hybrid Improved CNN,74.96,40.52,30.32,52.64
+H2 — Clean-focused,76.46,39.86,28.64,52.55
+H3 — PGD-focused,72.94,40.52,32.4,52.67
+H4 — Lower LR,73.3,39.8,30.52,51.91
+H5 — Increased Weight Decay,75.18,41.74,30.62,52.900000000000006

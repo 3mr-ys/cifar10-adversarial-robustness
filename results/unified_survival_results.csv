@@ -1,0 +1,7 @@
+Model,Split,N,Clean Accuracy (%),FGSM Survival (%),PGD-10 Survival (%),PGD-40 Survival (%)
+Baseline CNN,validation,5000,69.58,1.7000000000000033,0.14000000000000865,0.06000000000000039
+Improved CNN,validation,5000,88.2,3.4399999999999933,0.0,0.0
+FGSM-Trained CNN,validation,5000,77.48,39.78,30.66,28.000000000000007
+PGD-Trained CNN,validation,5000,75.4,40.52,33.78,31.960000000000004
+Clean ResNet-18,validation,5000,90.98,4.540000000000005,0.0,0.0
+Hybrid ResNet-18,validation,5000,78.74,43.72,37.12,34.92

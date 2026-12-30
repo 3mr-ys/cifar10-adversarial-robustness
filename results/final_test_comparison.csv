@@ -1,0 +1,4 @@
+Model,Clean Accuracy (%),PGD Accuracy (%),Attack Success Rate (%)
+Clean CNN,87.26,0.0,100.0
+FGSM-Trained CNN,77.13,27.51,64.33294437961882
+PGD-Trained CNN,74.98,31.39,58.13550280074686

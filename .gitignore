@@ -1,0 +1,19 @@
+# Locally downloaded CIFAR-10 and generated model checkpoints
+data/
+models/
+*.pth
+*.pt
+*.ckpt
+# Local environments and editor settings
+.venv/
+venv/
+.env
+.vscode/
+# Build/cache artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+__MACOSX/
+*.zip

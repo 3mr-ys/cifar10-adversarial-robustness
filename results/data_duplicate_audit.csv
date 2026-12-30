@@ -1,0 +1,7 @@
+Check,Count
+Extra duplicate images within training,0
+Extra duplicate images within validation,0
+Extra duplicate images within test,0
+Distinct image hashes shared: training/validation,0
+Distinct image hashes shared: training/test,0
+Distinct image hashes shared: validation/test,0
